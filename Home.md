@@ -7,7 +7,7 @@ bcdedit /set hypervisorlaunchtype off
 
 
 -- ativar
-bcdedit /set hypervisorlaunchtype on
+bcdedit /set hypervisorlaunchtype auto (on)
 
 -- caminho
 %WINDIR%\System32
